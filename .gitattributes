@@ -1,0 +1,2 @@
+Studies/data_files/strategy_population_data.csv filter=lfs diff=lfs merge=lfs -text
+Studies/output_files/strategy_genotype_frequencies.csv filter=lfs diff=lfs merge=lfs -text

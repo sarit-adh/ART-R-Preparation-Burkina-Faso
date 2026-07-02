@@ -1,0 +1,35 @@
+s1
+Rest-A: ['Centre', 'Nord', 'Cascades', 'Plateau Central', 'Sud Ouest', 'Centre Sud']
+Rest-B: ['Hauts Bassins', 'Est', 'Boucle du Mouhoun', 'Centre Nord', 'Sahel']
+
+s2
+Rest-A: ['Hauts Bassins', 'Est', 'Centre Nord', 'Nord', 'Plateau Central', 'Sud Ouest']
+Rest-B: ['Centre', 'Boucle du Mouhoun', 'Sahel', 'Cascades', 'Centre Sud']
+
+s3
+Rest-A: ['Hauts Bassins', 'Est', 'Nord', 'Sahel', 'Cascades', 'Plateau Central']
+Rest-B: ['Centre', 'Boucle du Mouhoun', 'Centre Nord', 'Sud Ouest', 'Centre Sud']
+
+s4
+Rest-A: ['Hauts Bassins', 'Boucle du Mouhoun', 'Centre Nord', 'Sahel', 'Cascades', 'Sud Ouest']
+Rest-B: ['Centre', 'Est', 'Nord', 'Plateau Central', 'Centre Sud']
+
+s5
+Rest-A: ['Hauts Bassins', 'Boucle du Mouhoun', 'Centre Nord', 'Sahel', 'Cascades', 'Plateau Central']
+Rest-B: ['Centre', 'Est', 'Nord', 'Sud Ouest', 'Centre Sud']
+
+s6
+Rest-A: ['Hauts Bassins', 'Est', 'Centre Nord', 'Sahel', 'Cascades', 'Centre Sud']
+Rest-B: ['Centre', 'Boucle du Mouhoun', 'Nord', 'Plateau Central', 'Sud Ouest']
+
+s7
+Rest-A: ['Hauts Bassins', 'Boucle du Mouhoun', 'Centre Nord', 'Nord', 'Cascades', 'Centre Sud']
+Rest-B: ['Centre', 'Est', 'Sahel', 'Plateau Central', 'Sud Ouest']
+
+s8
+Rest-A: ['Hauts Bassins', 'Est', 'Nord', 'Sahel', 'Cascades', 'Sud Ouest']
+Rest-B: ['Centre', 'Boucle du Mouhoun', 'Centre Nord', 'Plateau Central', 'Centre Sud']
+
+s9
+Rest-A: ['Hauts Bassins', 'Est', 'Boucle du Mouhoun', 'Sahel', 'Sud Ouest', 'Centre Sud']
+Rest-B: ['Centre', 'Centre Nord', 'Nord', 'Cascades', 'Plateau Central']

@@ -1,0 +1,71 @@
+healthdistrict_ID,healthdistrict_name,region,Cluster
+1,Banfora,Cascades,2
+2,Batié,Sud Ouest,1
+3,Bittou,Centre Est,2
+4,Bogande,Est,1
+5,Boromo,Boucle du Mouhoun,2
+6,Boulsa,Centre Nord,2
+7,Boussé,Plateau Central,3
+8,Dande,Hauts Bassins,1
+9,Dano,Sud Ouest,2
+10,Réo,Centre Ouest,2
+11,Dedougou,Boucle du Mouhoun,2
+12,Diapaga,Est,2
+13,Diébougou,Sud Ouest,2
+14,Djibo,Sahel,4
+15,Dori,Sahel,2
+16,Fada,Est,0
+17,Gaoua,Sud Ouest,4
+18,Garango,Centre Est,3
+19,Gayeri,Est,4
+20,Gorom-Gorom,Sahel,2
+21,Gourcy,Nord,0
+22,Hounde,Hauts Bassins,1
+23,Kampti,Sud Ouest,1
+24,Karangasso-Vigue,Hauts Bassins,1
+25,Kaya,Centre Nord,1
+26,Kombissiri,Centre Sud,0
+27,Kongoussi,Centre Nord,2
+28,Koudougou,Centre Ouest,1
+29,Koupéla,Centre Est,1
+30,Léo,Centre Ouest,4
+31,Manga,Centre Sud,3
+32,Mangodara,Cascades,2
+33,Manni,Est,4
+34,Nanoro,Centre Ouest,2
+35,N'dorola,Hauts Bassins,1
+36,Nouna,Boucle du Mouhoun,4
+37,Orodara,Hauts Bassins,1
+38,Ouahigouya,Nord,2
+39,Ouargaye,Centre Est,1
+40,Pama,Est,4
+41,Do,Hauts Bassins,1
+42,Pô,Centre Sud,1
+43,Pouytenga,Centre Est,3
+44,Sabou,Centre Ouest,1
+45,Saponé,Centre Sud,0
+46,Sapouy,Centre Ouest,1
+47,Lena,Hauts Bassins,1
+48,Sebba,Sahel,4
+49,Séguénéga,Nord,2
+50,Sindou,Cascades,2
+51,Solenzo,Boucle du Mouhoun,4
+52,Tenado,Centre Ouest,2
+53,Tenkodogo,Centre Est,3
+54,Titao,Nord,2
+55,Toma,Boucle du Mouhoun,2
+56,Tougan,Boucle du Mouhoun,2
+57,Tougouri,Centre Nord,2
+58,Yako,Nord,2
+59,Zabré,Centre Est,2
+60,Ziniaré,Plateau Central,0
+61,Zorgho,Plateau Central,3
+62,Boussouma,Centre Nord,2
+63,Thiou,Nord,4
+64,Barsalogho,Centre Nord,2
+65,Dafra,Hauts Bassins,4
+66,Boulmiougou,Centre,1
+67,Bogodogo,Centre,1
+68,Sig-noghin,Centre,1
+69,Baskuy,Centre,0
+70,Nongr-Massom,Centre,1
