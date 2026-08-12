@@ -7,7 +7,13 @@ The analysis uses v4.2.1 of the individual-based simulation model
 https://github.com/sarit-adh/Temple-Malaria-Simulation
 
 
-While "validation" folder consists of actual SQLite database output from the simulation, due to size constraints, only preprocessed and aggregated data are provided in the "study" folder. The complete dataset can be made available upon request.
+While "validation" folder consists of actual SQLite database output from the simulation, due to size constraints, only preprocessed and aggregated data are provided in the "study" folder. 
+
+The complete simulation output dataset can be downloaded from the following link
+
+https://filedn.com/lexUxgNbsuUbyRIygA2lmeR/Malaria-Simulation-Output-Files/2026-08-malariaibm-BurkinaFaso-MFT-rotation-complex-strategies/
+
+
 
 
 
